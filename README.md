@@ -1,16 +1,37 @@
-# React + Vite
+# My Movie App 🍿
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Une application web responsive de découverte de films, créée avec React.js, React Router, et Tailwind CSS.
 
-Currently, two official plugins are available:
+Ce projet utilise une architecture de composants modernes, incluant un hook personnalisé `useFetch` pour gérer les appels à l'API de TheMovieDB (TMDB).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ✨ Fonctionnalités
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Basé sur la structure du projet :
 
-## Expanding the ESLint configuration
+- **Accueil (`Home.jsx`) :** Affiche une grille des films populaires (`MovieCard.jsx`).
+- **Détails du Film (`MovieDetails.jsx`) :** Affiche une page dédiée avec les informations détaillées d'un film (`MovieInfo.jsx`).
+- **Navigation (`App.jsx`) :** Utilise **React Router** (`<Outlet />`) pour une navigation fluide entre les pages, avec un `Header` et `Footer` persistants.
+- **Data Fetching (`useFetch.js`) :** Utilise un hook (Hook) personnalisé et réutilisable pour gérer les états de chargement (loading), les erreurs et la récupération des données de l'API.
+- **Responsive Design :** Construit avec **Tailwind CSS** pour une adaptabilité parfaite sur mobile, tablette et bureau.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Stack Technique
+
+- **Framework :** React.js (Hooks)
+- **Routage :** React Router DOM
+- **Styling :** Tailwind CSS
+- **Données :** API REST de TheMovieDB (TMDB)
+- **Outils (Build) :** Vite.js
+
+---
+
+## 🚀 Comment l'installer et le lancer localement
+
+Suivez ces étapes pour faire fonctionner le projet sur votre machine.
+
+### 1. Prérequis
+
+Assurez-vous d'avoir [Node.js](https://nodejs.org/) (version 16+) installé.
